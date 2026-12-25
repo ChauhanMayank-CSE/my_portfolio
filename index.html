@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank Pratap Singh — Aspiring Software Engineer | B.Tech CSE</title>
+  <meta name="description" content="Personal portfolio of Mayank Pratap Singh Chauhan, a B.Tech Computer Science and Engineering student at Galgotias University, Greater Noida. Exploring C, C++, Web Development, and Data Structures & Algorithms." />
+  <meta name="author" content="Mayank Pratap Singh Chauhan" />
+  <meta name="keywords" content="Mayank Pratap Singh Chauhan, B.Tech CSE, Galgotias University, Aspiring Software Engineer, Portfolio, C++, HTML, CSS, JavaScript, DSA" />
+  <meta name="theme-color" content="#07090e" id="meta-theme-color" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mayank Pratap Singh Chauhan — Aspiring Software Engineer" />
+  <meta property="og:description" content="B.Tech CSE student at Galgotias University exploring C, C++, Web Development, and Data Structures & Algorithms." />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mayank Pratap Singh Chauhan — Aspiring Software Engineer" />
+  <meta name="twitter:description" content="Aspiring Software Developer | B.Tech CSE Student | Future Software Engineer." />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='50%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2307090e'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='28' fill='%23f1f5f9'%3EMP%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Prevent theme flash before CSS loads -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('mpsc-theme');
+        var theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip Navigation Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-monogram">
+        <span>MP</span>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+      <p class="loader-text">Initializing portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Subtle Desktop Cursor Spotlight -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Ambient Fixed Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Mayank Pratap Singh Chauhan - Home">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-text">MP Singh<span class="brand-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#journey" class="nav-link" data-section="journey">Journey</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark and light theme"
+          title="Toggle theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <ul class="mobile-nav-list" role="list">
+          <li><a href="#home" class="mobile-nav-link" data-section="home"><span class="mobile-idx">01</span>Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about"><span class="mobile-idx">02</span>About</a></li>
+          <li><a href="#education" class="mobile-nav-link" data-section="education"><span class="mobile-idx">03</span>Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span class="mobile-idx">04</span>Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span class="mobile-idx">05</span>Projects</a></li>
+          <li><a href="#journey" class="mobile-nav-link" data-section="journey"><span class="mobile-idx">06</span>Journey</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span class="mobile-idx">07</span>Contact</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+          <a href="mailto:chauhanmpsingh20@gmail.com" class="mobile-meta-link">chauhanmpsingh20@gmail.com</a>
+          <a href="https://www.linkedin.com/in/mayank-pratap-singh-706527441" target="_blank" rel="noopener noreferrer" class="mobile-meta-link">LinkedIn Profile &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home" aria-label="Introduction">
+      <!-- Subtle particle constellation canvas -->
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Floating geometric accents -->
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="geo-shape geo-ring"></div>
+        <div class="geo-shape geo-square"></div>
+        <div class="geo-shape geo-dot-grid"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge hero-reveal" style="--delay: 0ms">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>B.Tech CSE Core &middot; Galgotias University</span>
+          </div>
+
+          <h1 class="hero-title hero-reveal" style="--delay: 80ms">
+            Hi, I'm <span class="gradient-text">Mayank Pratap Singh Chauhan.</span>
+          </h1>
+
+          <p class="hero-headline hero-reveal" style="--delay: 150ms">
+            Aspiring Software Engineer. Curious Mind. Relentless Learner.
+          </p>
+
+          <div class="hero-rotator hero-reveal" style="--delay: 210ms" aria-live="polite">
+            <span class="rotator-prefix">&gt;_</span>
+            <span class="rotator-text" id="rotator-text">Aspiring Software Developer.</span>
+            <span class="rotator-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-intro hero-reveal" style="--delay: 270ms">
+            I'm a Computer Science Engineering student at Galgotias University, Greater Noida, passionate about technology, programming, and building things that make a difference. Currently exploring C, C++, and web development while strengthening my problem-solving abilities through Data Structures and Algorithms. I believe great engineers are built through curiosity, consistency, and the courage to keep learning. My journey is just beginning, and I'm focused on transforming ideas into meaningful digital experiences while growing into a skilled software engineer.
+          </p>
+
+          <div class="hero-cta hero-reveal" style="--delay: 330ms">
+            <a href="#journey" class="btn btn-primary">
+              <span>Explore My Journey</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-links hero-reveal" style="--delay: 390ms">
+            <a href="https://www.linkedin.com/in/mayank-pratap-singh-706527441" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:chauhanmpsingh20@gmail.com" class="social-pill" aria-label="Send email to Mayank">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>chauhanmpsingh20@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Profile / Introduction Card -->
+        <aside class="hero-card-wrap hero-reveal" style="--delay: 220ms" aria-label="Profile Summary">
+          <div class="profile-card spotlight-card">
+            <div class="profile-card-glow" aria-hidden="true"></div>
+            <div class="profile-card-header">
+              <div class="avatar-ring" aria-label="Initials avatar MS for Mayank Pratap Singh">
+                <div class="avatar-inner">
+                  <span class="avatar-initials">MS</span>
+                </div>
+                <span class="avatar-status" title="Currently learning & building"></span>
+              </div>
+              <div class="profile-identity">
+                <h2 class="profile-name">Mayank Pratap Singh</h2>
+                <p class="profile-role">CSE Undergraduate &middot; Class of 2030</p>
+              </div>
+            </div>
+
+            <div class="profile-code-snippet" aria-label="Developer profile summary snippet">
+              <div class="snippet-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="snippet-file">profile.cpp</span>
+              </div>
+              <pre><code><span class="tok-kw">struct</span> <span class="tok-type">Engineer</span> {
+  <span class="tok-type">string</span> focus   = <span class="tok-str">"C++ &amp; DSA"</span>;
+  <span class="tok-type">string</span> web     = <span class="tok-str">"HTML, CSS, JS"</span>;
+  <span class="tok-type">string</span> mindset = <span class="tok-str">"Learn daily"</span>;
+  <span class="tok-type">bool</span>   curious = <span class="tok-bool">true</span>;
+};</code></pre>
+            </div>
+
+            <dl class="profile-meta-list">
+              <div class="profile-meta-row">
+                <dt>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  University
+                </dt>
+                <dd>Galgotias University</dd>
+              </div>
+              <div class="profile-meta-row">
+                <dt>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Location
+                </dt>
+                <dd>Greater Noida, UP, India</dd>
+              </div>
+              <div class="profile-meta-row">
+                <dt>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  Stage
+                </dt>
+                <dd>First-Year Foundation</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 &mdash; About Me</span>
+          <h2 class="section-title" id="about-heading">Beyond the Code.</h2>
+          <p class="section-subtitle">
+            From strong classroom foundations to writing my first lines of C++, every step is driven by curiosity and consistency.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              My story with learning began long before college. From <strong>UKG all the way through Class 12</strong>, I grew up academically at <strong>St. John Vianney School</strong> in Tanda, Rampur, Uttar Pradesh. Spending my entire school life in one place taught me discipline, consistency, and the value of showing up every day ready to improve.
+            </p>
+            <p>
+              During those years, two subjects stood out immediately: <strong>Mathematics</strong> and <strong>Computer Application</strong>. Scoring <strong>97/100</strong> in Mathematics and <strong>98/100</strong> in Computer Application in Class 10 confirmed what I already felt — I genuinely enjoy structured logic, solving puzzles, and understanding how technology works beneath the surface.
+            </p>
+            <p>
+              After completing Class 12 in the PCM stream in 2026, I stepped into an exciting new chapter: pursuing a <strong>B.Tech in Computer Science and Engineering (CSE Core)</strong> at <strong>Galgotias University, Greater Noida</strong>. Today, I'm actively building my programming foundation in <strong>C, C++, and modern web development</strong> while beginning my journey into <strong>Data Structures and Algorithms</strong>.
+            </p>
+            <p>
+              My ambition is to grow into a skilled, thoughtful software engineer who writes clean code and builds products that matter. I know mastery doesn't happen overnight — it's earned through daily practice, real experimentation, and the humility to keep learning.
+            </p>
+
+            <blockquote class="about-quote reveal">
+              <span class="quote-accent" aria-hidden="true">&ldquo;</span>
+              <p>Every expert was once a beginner. I'm here to build, learn, experiment, and grow.</p>
+            </blockquote>
+          </div>
+
+          <div class="stats-grid" aria-label="Academic highlights">
+            <article class="stat-card spotlight-card reveal" style="--stagger: 0">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <div class="stat-value">
+                <span class="counter" data-target="93.2" data-decimals="1">0</span><span class="stat-suffix">%</span>
+              </div>
+              <h3 class="stat-label">Class 10</h3>
+              <p class="stat-desc">St. John Vianney School &middot; 2024</p>
+            </article>
+
+            <article class="stat-card spotlight-card reveal" style="--stagger: 1">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="stat-value">
+                <span class="counter" data-target="84.4" data-decimals="1">0</span><span class="stat-suffix">%</span>
+              </div>
+              <h3 class="stat-label">Class 12</h3>
+              <p class="stat-desc">PCM Stream &middot; 2026</p>
+            </article>
+
+            <article class="stat-card spotlight-card reveal" style="--stagger: 2">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>
+              </div>
+              <div class="stat-value">
+                <span class="counter" data-target="97" data-decimals="0">0</span><span class="stat-suffix">/100</span>
+              </div>
+              <h3 class="stat-label">Mathematics</h3>
+              <p class="stat-desc">Class 10 Board Score</p>
+            </article>
+
+            <article class="stat-card spotlight-card reveal" style="--stagger: 3">
+              <div class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div class="stat-value">
+                <span class="counter" data-target="98" data-decimals="0">0</span><span class="stat-suffix">/100</span>
+              </div>
+              <h3 class="stat-label">Computer Application</h3>
+              <p class="stat-desc">Class 10 Board Score</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION TIMELINE ==================== -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 &mdash; Education</span>
+          <h2 class="section-title" id="education-heading">Academic Foundation.</h2>
+          <p class="section-subtitle highlight-callout">
+            From UKG to Class 12, one school shaped my foundation. Now, I'm beginning a new chapter in engineering.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <!-- 2024 Class 10 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2024</span>
+                <span class="timeline-badge badge-blue">UKG &ndash; Class 10</span>
+              </div>
+              <h3 class="timeline-title">Class 10 (Secondary School)</h3>
+              <p class="timeline-school">St. John Vianney School</p>
+              <p class="timeline-location">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Tanda, Rampur, Uttar Pradesh
+              </p>
+              <div class="timeline-score-row">
+                <div class="score-pill score-primary">Percentage: <strong>93.2%</strong></div>
+                <div class="score-pill">Mathematics: <strong>97/100</strong></div>
+                <div class="score-pill">Computer Application: <strong>98/100</strong></div>
+              </div>
+              <p class="timeline-note">
+                Strong scores in Mathematics and Computer Application sparked my commitment to analytical thinking and software engineering.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2026 Class 12 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">2026</span>
+                <span class="timeline-badge badge-violet">PCM Stream</span>
+              </div>
+              <h3 class="timeline-title">Class 12 (Senior Secondary)</h3>
+              <p class="timeline-school">St. John Vianney School</p>
+              <p class="timeline-location">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Tanda, Rampur, Uttar Pradesh
+              </p>
+              <div class="timeline-score-row">
+                <div class="score-pill score-primary">Percentage: <strong>84.4%</strong></div>
+                <div class="score-pill">Physics, Chemistry, Mathematics</div>
+              </div>
+              <p class="timeline-note">
+                Completed an uninterrupted <strong>UKG to Class 12</strong> journey at the same school, building lifelong discipline before transitioning to university.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2026 - Present B.Tech CSE -->
+          <article class="timeline-item reveal">
+            <div class="timeline-node node-active" aria-hidden="true">
+              <span class="node-ping"></span>
+            </div>
+            <div class="timeline-card spotlight-card timeline-card-current">
+              <div class="timeline-meta">
+                <span class="timeline-year">2026 &ndash; Present</span>
+                <span class="timeline-badge badge-emerald">Current Chapter</span>
+              </div>
+              <h3 class="timeline-title">B.Tech in Computer Science and Engineering</h3>
+              <p class="timeline-school">Galgotias University <span class="core-tag">CSE Core</span></p>
+              <p class="timeline-location">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Greater Noida, Uttar Pradesh, India
+              </p>
+              <div class="timeline-score-row">
+                <div class="score-pill score-active">Focus: C, C++, Web Dev &amp; DSA</div>
+              </div>
+              <p class="timeline-note">
+                Actively developing core engineering fundamentals, programming fluency, and a problem-solving mindset from day one.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 &mdash; Technical Skills</span>
+          <h2 class="section-title" id="skills-heading">Building My Toolkit.</h2>
+          <p class="section-subtitle">
+            An honest snapshot of where I am right now — actively learning the fundamentals with clarity and zero exaggeration.
+          </p>
+        </div>
+
+        <!-- Skill Category Filter -->
+        <div class="skill-filters reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Skills</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="programming">Programming</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web Development</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="cs">Computer Science</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- C Programming -->
+          <article class="skill-card spotlight-card reveal" data-category="programming" style="--stagger: 0">
+            <div class="skill-card-top">
+              <div class="skill-icon icon-c" aria-hidden="true">
+                <span>C</span>
+              </div>
+              <span class="skill-status status-learning">Currently Learning</span>
+            </div>
+            <h3 class="skill-name">C Programming</h3>
+            <p class="skill-cat">Programming &middot; Core Language</p>
+            <p class="skill-desc">Variables, control flow, functions, arrays, and building a clear mental model of how code executes.</p>
+            <div class="skill-meter" aria-label="Learning progress: early foundation">
+              <div class="meter-label"><span>Foundation stage</span><span>Beginner</span></div>
+              <div class="meter-track"><div class="meter-fill" style="--level: 38%"></div></div>
+            </div>
+          </article>
+
+          <!-- C++ Programming -->
+          <article class="skill-card spotlight-card reveal" data-category="programming" style="--stagger: 1">
+            <div class="skill-card-top">
+              <div class="skill-icon icon-cpp" aria-hidden="true">
+                <span>C++</span>
+              </div>
+              <span class="skill-status status-learning">Currently Learning</span>
+            </div>
+            <h3 class="skill-name">C++ Programming</h3>
+            <p class="skill-cat">Programming &middot; Primary Focus</p>
+            <p class="skill-desc">Core syntax, logic building, problem practice, and transitioning into structured programming for DSA.</p>
+            <div class="skill-meter" aria-label="Learning progress: early foundation">
+              <div class="meter-label"><span>Foundation stage</span><span>Beginner</span></div>
+              <div class="meter-track"><div class="meter-fill" style="--level: 40%"></div></div>
+            </div>
+          </article>
+
+          <!-- HTML5 -->
+          <article class="skill-card spotlight-card reveal" data-category="web" style="--stagger: 2">
+            <div class="skill-card-top">
+              <div class="skill-icon icon-html" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <span class="skill-status status-learning">Currently Learning</span>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-cat">Web Development &middot; Structure</p>
+            <p class="skill-desc">Semantic markup, accessible document layouts, forms, and structuring clean web pages.</p>
+            <div class="skill-meter" aria-label="Learning progress: beginner">
+              <div class="meter-label"><span>Foundation stage</span><span>Beginner</span></div>
+              <div class="meter-track"><div class="meter-fill" style="--level: 45%"></div></div>
+            </div>
+          </article>
+
+          <!-- CSS3 -->
+          <article class="skill-card spotlight-card reveal" data-category="web" style="--stagger: 3">
+            <div class="skill-card-top">
+              <div class="skill-icon icon-css" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <span class="skill-status status-exploring">Learning</span>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-cat">Web Development &middot; Styling</p>
+            <p class="skill-desc">Exploring Flexbox, Grid, responsive design principles, typography, and modern UI aesthetics.</p>
+            <div class="skill-meter" aria-label="Learning progress: learning">
+              <div class="meter-label"><span>Early exploration</span><span>Learning</span></div>
+              <div class="meter-track"><div class="meter-fill" style="--level: 32%"></div></div>
+            </div>
+          </article>
+
+          <!-- JavaScript -->
+          <article class="skill-card spotlight-card reveal" data-category="web" style="--stagger: 4">
+            <div class="skill-card-top">
+              <div class="skill-icon icon-js" aria-hidden="true">
+                <span>JS</span>
+              </div>
+              <span class="skill-status status-exploring">Learning</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-cat">Web Development &middot; Interactivity</p>
+            <p class="skill-desc">Getting started with DOM basics, event handling, and adding dynamic behavior to web pages.</p>
+            <div class="skill-meter" aria-label="Learning progress: just starting">
+              <div class="meter-label"><span>Just getting started</span><span>Learning</span></div>
+              <div class="meter-track"><div class="meter-fill" style="--level: 22%"></div></div>
+            </div>
+          </article>
+
+          <!-- DSA in C++ -->
+          <article class="skill-card spotlight-card reveal" data-category="cs" style="--stagger: 5">
+            <div class="skill-card-top">
+              <div class="skill-icon icon-dsa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              </div>
+              <span class="skill-status status-beginner">Beginner</span>
+            </div>
+            <h3 class="skill-name">Data Structures &amp; Algorithms</h3>
+            <p class="skill-cat">Computer Science &middot; C++</p>
+            <p class="skill-desc">Beginning with arrays, basic searching, sorting, and understanding algorithmic thinking step by step.</p>
+            <div class="skill-meter" aria-label="Learning progress: beginner">
+              <div class="meter-label"><span>Starting strong</span><span>Beginner</span></div>
+              <div class="meter-track"><div class="meter-fill" style="--level: 25%"></div></div>
+            </div>
+          </article>
+
+          <!-- Problem Solving -->
+          <article class="skill-card spotlight-card reveal" data-category="cs" style="--stagger: 6">
+            <div class="skill-card-top">
+              <div class="skill-icon icon-ps" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-1.04"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-1.04"/></svg>
+              </div>
+              <span class="skill-status status-developing">Developing</span>
+            </div>
+            <h3 class="skill-name">Problem Solving</h3>
+            <p class="skill-cat">Computer Science &middot; Mindset</p>
+            <p class="skill-desc">Breaking unfamiliar problems into smaller logical steps, tracing edge cases, and refining solutions.</p>
+            <div class="skill-meter" aria-label="Learning progress: developing">
+              <div class="meter-label"><span>Growing daily</span><span>Developing</span></div>
+              <div class="meter-track"><div class="meter-fill" style="--level: 36%"></div></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Currently Exploring Subsection -->
+        <div class="exploring-panel reveal">
+          <div class="exploring-header">
+            <h3 class="exploring-title">Currently Exploring</h3>
+            <p class="exploring-note">Areas of active curiosity and ongoing study &mdash; learning interests, not claimed mastery.</p>
+          </div>
+          <div class="exploring-tags" role="list">
+            <span class="explore-chip" role="listitem">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Problem Solving
+            </span>
+            <span class="explore-chip" role="listitem">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Programming Fundamentals
+            </span>
+            <span class="explore-chip" role="listitem">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Web Development
+            </span>
+            <span class="explore-chip" role="listitem">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Data Structures and Algorithms
+            </span>
+            <span class="explore-chip" role="listitem">
+              <span class="chip-dot" aria-hidden="true"></span>
+              Software Development Concepts
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 &mdash; Projects</span>
+          <h2 class="section-title" id="projects-heading">Work in the Making.</h2>
+          <p class="section-subtitle">
+            Honest snapshots of my first projects. No fabricated links or fake metrics &mdash; real work will be published here as I build it.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Personal Portfolio Website -->
+          <article class="project-card spotlight-card reveal" style="--stagger: 0">
+            <div class="project-preview preview-portfolio" aria-hidden="true">
+              <div class="preview-browser">
+                <div class="preview-browser-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="preview-browser-body">
+                  <div class="mock-line mock-title"></div>
+                  <div class="mock-line mock-sub"></div>
+                  <div class="mock-blocks">
+                    <div class="mock-block"></div>
+                    <div class="mock-block"></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-status-badge status-in-progress">In Progress</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                My first personal developer portfolio, crafted to document my academic foundation, current skills, and ongoing engineering journey.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-proj btn-proj-primary" data-toast="You are currently viewing this portfolio live!">&nearr; Live Demo</button>
+                <button type="button" class="btn-proj btn-proj-ghost" data-toast="GitHub repository coming soon — stay tuned!" aria-label="GitHub repository coming soon for Personal Portfolio Website">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  GitHub (Soon)
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: C++ Programming Collection -->
+          <article class="project-card spotlight-card reveal" style="--stagger: 1">
+            <div class="project-preview preview-cpp" aria-hidden="true">
+              <div class="preview-terminal">
+                <div class="term-line"><span class="term-p">$</span> g++ main.cpp -o learn</div>
+                <div class="term-line term-out">&gt; Loops &amp; Functions</div>
+                <div class="term-line term-out">&gt; Arrays &amp; Strings</div>
+                <div class="term-line term-out">&gt; OOP Basics...</div>
+              </div>
+              <span class="project-status-badge status-coming-soon">Coming Soon</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">C++ Programming Collection</h3>
+              <p class="project-desc">
+                A growing set of programming exercises, logic-building drills, and fundamental C++ concepts organized as I learn the language.
+              </p>
+              <div class="project-tags">
+                <span class="tag">C++</span>
+                <span class="tag">Fundamentals</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-proj btn-proj-ghost full-width" data-toast="GitHub repository for C++ Programming Collection will be linked once published." aria-label="GitHub repository coming soon for C++ Programming Collection">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  GitHub &mdash; Coming Soon
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Beginner DSA Practice -->
+          <article class="project-card spotlight-card reveal" style="--stagger: 2">
+            <div class="project-preview preview-dsa" aria-hidden="true">
+              <svg class="dsa-svg" viewBox="0 0 220 110" fill="none">
+                <line x1="110" y1="24" x2="62" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.45"/>
+                <line x1="110" y1="24" x2="158" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.45"/>
+                <line x1="62" y1="60" x2="36" y2="92" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+                <line x1="62" y1="60" x2="88" y2="92" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+                <line x1="158" y1="60" x2="184" y2="92" stroke="currentColor" stroke-width="1.5" opacity="0.35"/>
+                <circle cx="110" cy="24" r="11" class="dsa-node-main"/>
+                <circle cx="62" cy="60" r="9" class="dsa-node"/>
+                <circle cx="158" cy="60" r="9" class="dsa-node"/>
+                <circle cx="36" cy="92" r="7" class="dsa-node-dim"/>
+                <circle cx="88" cy="92" r="7" class="dsa-node-dim"/>
+                <circle cx="184" cy="92" r="7" class="dsa-node-dim"/>
+              </svg>
+              <span class="project-status-badge status-coming-soon">Coming Soon</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Beginner DSA Practice</h3>
+              <p class="project-desc">
+                Learning and implementing foundational data structures and classic algorithms cleanly in C++ to build problem-solving fluency.
+              </p>
+              <div class="project-tags">
+                <span class="tag">C++</span>
+                <span class="tag">DSA</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-proj btn-proj-ghost full-width" data-toast="GitHub repository for Beginner DSA Practice will be linked once published." aria-label="GitHub repository coming soon for Beginner DSA Practice">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                  GitHub &mdash; Coming Soon
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-empty-note reveal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <p>More real-world projects and public GitHub repositories will appear here as I build, test, and ship them throughout my B.Tech CSE journey.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MY JOURNEY SECTION ==================== -->
+    <section class="section" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 &mdash; My Journey</span>
+          <h2 class="section-title" id="journey-heading">The Journey Has Just Begun.</h2>
+          <p class="section-subtitle">
+            Every meaningful engineering career starts with small, intentional milestones. Here is where I've been and where I'm headed.
+          </p>
+        </div>
+
+        <ol class="journey-list">
+          <li class="journey-step reveal" style="--stagger: 0">
+            <span class="step-number">01</span>
+            <div class="step-content">
+              <div class="step-header">
+                <h3>Built a strong academic foundation</h3>
+                <span class="step-pill pill-done">Foundation</span>
+              </div>
+              <p>Spent UKG through Class 12 at St. John Vianney School, developing consistency, curiosity, and strong core academics.</p>
+            </div>
+          </li>
+
+          <li class="journey-step reveal" style="--stagger: 1">
+            <span class="step-number">02</span>
+            <div class="step-content">
+              <div class="step-header">
+                <h3>Developed an interest in mathematics and computer applications</h3>
+                <span class="step-pill pill-done">Spark</span>
+              </div>
+              <p>Scoring 97/100 in Mathematics and 98/100 in Computer Application confirmed my passion for logic and computing.</p>
+            </div>
+          </li>
+
+          <li class="journey-step reveal" style="--stagger: 2">
+            <span class="step-number">03</span>
+            <div class="step-content">
+              <div class="step-header">
+                <h3>Started B.Tech CSE at Galgotias University</h3>
+                <span class="step-pill pill-done">New Chapter</span>
+              </div>
+              <p>Stepped into Computer Science and Engineering (CSE Core) in Greater Noida to turn curiosity into engineering skill.</p>
+            </div>
+          </li>
+
+          <li class="journey-step reveal" style="--stagger: 3">
+            <span class="step-number">04</span>
+            <div class="step-content">
+              <div class="step-header">
+                <h3>Began learning C and C++</h3>
+                <span class="step-pill pill-now">In Progress</span>
+              </div>
+              <p>Writing foundational programs, mastering syntax, and building clear thinking around memory and logic.</p>
+            </div>
+          </li>
+
+          <li class="journey-step reveal" style="--stagger: 4">
+            <span class="step-number">05</span>
+            <div class="step-content">
+              <div class="step-header">
+                <h3>Started exploring HTML and web development</h3>
+                <span class="step-pill pill-now">In Progress</span>
+              </div>
+              <p>Learning how the web works from structure to styling and interactivity — starting with this very portfolio.</p>
+            </div>
+          </li>
+
+          <li class="journey-step reveal" style="--stagger: 5">
+            <span class="step-number">06</span>
+            <div class="step-content">
+              <div class="step-header">
+                <h3>Beginning the journey of DSA and problem-solving</h3>
+                <span class="step-pill pill-now">In Progress</span>
+              </div>
+              <p>Practicing step-by-step decomposition and foundational data structures in C++ to build lasting problem-solving habits.</p>
+            </div>
+          </li>
+
+          <li class="journey-step reveal" style="--stagger: 6">
+            <span class="step-number">07</span>
+            <div class="step-content">
+              <div class="step-header">
+                <h3>Working towards becoming a software engineer</h3>
+                <span class="step-pill pill-next">Horizon</span>
+              </div>
+              <p>Committed to consistent practice, meaningful projects, and growing into a reliable engineer who builds impactful software.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== CURRENTLY LEARNING SECTION ==================== -->
+    <section class="section section-alt" id="learning" aria-labelledby="learning-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 &mdash; Currently Learning</span>
+          <h2 class="section-title" id="learning-heading">Learning Today. Building Tomorrow.</h2>
+          <p class="section-subtitle">
+            The core pillars receiving my daily focus right now.
+          </p>
+        </div>
+
+        <div class="learning-grid">
+          <article class="learning-card spotlight-card reveal" style="--stagger: 0">
+            <div class="learning-top">
+              <span class="learning-icon" aria-hidden="true">C</span>
+              <span class="live-dot" title="Active focus"></span>
+            </div>
+            <h3>C Programming</h3>
+            <p>Understanding structured programming, loops, conditionals, functions, and core memory basics.</p>
+          </article>
+
+          <article class="learning-card spotlight-card reveal" style="--stagger: 1">
+            <div class="learning-top">
+              <span class="learning-icon" aria-hidden="true">C++</span>
+              <span class="live-dot" title="Active focus"></span>
+            </div>
+            <h3>C++ Programming</h3>
+            <p>Building fluency in C++ fundamentals as my primary language for logic and competitive thinking.</p>
+          </article>
+
+          <article class="learning-card spotlight-card reveal" style="--stagger: 2">
+            <div class="learning-top">
+              <span class="learning-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <span class="live-dot" title="Active focus"></span>
+            </div>
+            <h3>HTML &amp; CSS</h3>
+            <p>Crafting clean, semantic, responsive layouts with accessible structure and modern visual polish.</p>
+          </article>
+
+          <article class="learning-card spotlight-card reveal" style="--stagger: 3">
+            <div class="learning-top">
+              <span class="learning-icon" aria-hidden="true">JS</span>
+              <span class="live-dot" title="Active focus"></span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Exploring how scripts bring static pages to life through events, logic, and DOM interaction.</p>
+          </article>
+
+          <article class="learning-card spotlight-card reveal" style="--stagger: 4">
+            <div class="learning-top">
+              <span class="learning-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              </span>
+              <span class="live-dot" title="Active focus"></span>
+            </div>
+            <h3>Data Structures &amp; Algorithms</h3>
+            <p>Starting from arrays, complexity intuition, and foundational searching &amp; sorting in C++.</p>
+          </article>
+
+          <article class="learning-card spotlight-card reveal" style="--stagger: 5">
+            <div class="learning-top">
+              <span class="learning-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
+              </span>
+              <span class="live-dot" title="Active focus"></span>
+            </div>
+            <h3>Problem Solving</h3>
+            <p>Practicing patience, breaking down complex prompts, and building repeatable analytical habits.</p>
+          </article>
+        </div>
+
+        <p class="learning-mantra reveal">
+          <span class="gradient-text">&ldquo;Small progress every day leads to extraordinary results.&rdquo;</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 &mdash; Contact</span>
+          <h2 class="section-title" id="contact-heading">Have an Idea? Let's Connect.</h2>
+          <p class="section-subtitle">
+            Always happy to connect with fellow students, developers, mentors, and anyone passionate about technology and learning.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info reveal">
+            <div class="contact-card spotlight-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">Primary Email</span>
+                <a href="mailto:chauhanmpsingh20@gmail.com" class="contact-value">chauhanmpsingh20@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="chauhanmpsingh20@gmail.com" aria-label="Copy primary email address" title="Copy email">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+
+            <div class="contact-card spotlight-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">University Email</span>
+                <a href="mailto:mayank.26scse1010188@galgotiasuniversity.ac.in" class="contact-value break-email">mayank.26scse1010188@galgotiasuniversity.ac.in</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="mayank.26scse1010188@galgotiasuniversity.ac.in" aria-label="Copy university email address" title="Copy university email">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+
+            <div class="contact-card spotlight-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/mayank-pratap-singh-706527441" target="_blank" rel="noopener noreferrer" class="contact-value">in/mayank-pratap-singh-706527441</a>
+              </div>
+              <a href="https://www.linkedin.com/in/mayank-pratap-singh-706527441" target="_blank" rel="noopener noreferrer" class="copy-btn" aria-label="Open LinkedIn profile in new tab" title="Open LinkedIn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+
+            <div class="contact-cta-row">
+              <a href="mailto:chauhanmpsingh20@gmail.com" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>Email Me</span>
+              </a>
+              <a href="https://www.linkedin.com/in/mayank-pratap-singh-706527441" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <span>Connect on LinkedIn</span>
+              </a>
+            </div>
+
+            <p class="contact-location-note">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Based in Greater Noida, Uttar Pradesh, India
+            </p>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-card spotlight-card reveal" style="--stagger: 1">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Your full name" autocomplete="name" required />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email</label>
+                  <input type="email" id="contact-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="What would you like to talk about?" required />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                <span>Compose Email via App</span>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+
+              <p class="form-disclaimer">
+                Note: This is a static portfolio without a backend server. Submitting validates your message and opens your default email app pre-filled to <strong>chauhanmpsingh20@gmail.com</strong>.
+              </p>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">MS</span>
+          <span class="brand-text">Mayank Pratap Singh</span>
+        </a>
+        <p class="footer-tagline">Aspiring Software Engineer | Always Learning, Always Building.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="current-year">2026</span> Mayank Pratap Singh Chauhan. Built with HTML, CSS &amp; Vanilla JavaScript.</p>
+        <div class="footer-actions">
+          <a href="https://www.linkedin.com/in/mayank-pratap-singh-706527441" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="mailto:chauhanmpsingh20@gmail.com" class="footer-icon-link" aria-label="Email Mayank">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <button type="button" class="footer-top-link" id="footer-top-btn" aria-label="Back to top">
+            Back to top &uarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
